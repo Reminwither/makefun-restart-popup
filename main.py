@@ -1,21 +1,21 @@
-"""Write the make.fun competition entry to ``entry.txt``.
+"""Write this make.fun entry — a brutally honest restart-popup line — to disk.
 
-The single line of entry text is written to the output directory, which is
-``MAKEFUN_OUTPUT_DIR`` when set, otherwise ``/output``. The directory is
-created if missing, the file is UTF-8 encoded, and it deliberately has no
-trailing newline.
+The single line is written to ``entry.txt`` in ``MAKEFUN_OUTPUT_DIR`` when set,
+otherwise ``/output``. The directory is created if missing, the file is UTF-8
+encoded, and it deliberately ends with no trailing newline. Entries are capped
+at 199 characters; ``EXPECTED_CHARS`` guards the exact length of this one.
 """
 
 import os
 
 ENTRY_FILENAME = "entry.txt"
 DEFAULT_OUTPUT_DIR = "/output"
-EXPECTED_CHARS = 176
+# make.fun allows at most 199 characters; this entry is deliberately tighter.
+EXPECTED_CHARS = 134
 
 ENTRY_TEXT = (
-    "Restart required: we waited six hours, then chose five minutes before "
-    "your deadline \u2014 40 tabs open, nothing saved \u2014 to install a new "
-    "shade of blue. Timing is our love language."
+    "Restart required in 10 minutes. Yes, mid-presentation. The update changes "
+    "one icon's shade of blue, and 'Remind me later' has retired."
 )
 
 
